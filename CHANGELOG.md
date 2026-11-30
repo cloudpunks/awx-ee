@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/cloudpunks/awx-ee/compare/v2.0.2...v2.1.0) (2026-11-30)
+
+### Dependencies
+
+* **minor:** update dependency pipx to v1.19.1 ([#92](https://github.com/cloudpunks/awx-ee/issues/92)) ([232424b](https://github.com/cloudpunks/awx-ee/commit/232424b7532d50330db8ae184ce8fa7d75b6aa63))
+* **patch:** update dependency pipx to v1.19.2 ([#93](https://github.com/cloudpunks/awx-ee/issues/93)) ([5b59941](https://github.com/cloudpunks/awx-ee/commit/5b59941afd5e1a7e73147a19f701b644099d27e9))
+
 ## [2.0.2](https://github.com/cloudpunks/awx-ee/compare/v2.0.1...v2.0.2) (2026-11-23)
 
 * automated release update [skip ci] ([5332082](https://github.com/cloudpunks/awx-ee/commit/5332082359f31532d2a847b76599d42e074ad160))
