@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.1](https://github.com/cloudpunks/awx-ee/compare/v2.1.0...v2.1.1) (2026-12-07)
+
+### Dependencies
+
+* **patch:** update dependency pipx to v1.19.3 ([#94](https://github.com/cloudpunks/awx-ee/issues/94)) ([4aa24bb](https://github.com/cloudpunks/awx-ee/commit/4aa24bb05f4dfd5df7804f0f8d61ab893bb0e54a))
+
 ## [2.1.0](https://github.com/cloudpunks/awx-ee/compare/v2.0.2...v2.1.0) (2026-11-30)
 
 ### Dependencies
