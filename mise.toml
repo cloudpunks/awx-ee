@@ -4,6 +4,6 @@
 node = "26"
 pipx = "1.19.3"
 pre-commit = "4.7.0"
-python = "3.15.2"
+python = "3.15.3"
 
 "pipx:ansible-builder" = "3.2.0"
