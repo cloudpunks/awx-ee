@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.2.0](https://github.com/cloudpunks/awx-ee/compare/v2.1.1...v2.2.0) (2026-12-14)
+
+### Dependencies
+
+* **minor:** update dependency pipx to v1.20.0 ([#97](https://github.com/cloudpunks/awx-ee/issues/97)) ([ec85451](https://github.com/cloudpunks/awx-ee/commit/ec85451c29bbda64eb2a7eac1e76884299295de7))
+* **minor:** update dependency pipx to v1.21.1 ([#98](https://github.com/cloudpunks/awx-ee/issues/98)) ([8ba7a93](https://github.com/cloudpunks/awx-ee/commit/8ba7a93ee4d826e411248048441ed4bb054fd223))
+* **patch:** update dependency pipx to v1.19.4 ([#96](https://github.com/cloudpunks/awx-ee/issues/96)) ([625f158](https://github.com/cloudpunks/awx-ee/commit/625f158fcc895db7c495d77d057930d76ddfd692))
+* **patch:** update dependency pipx to v1.21.3 ([#99](https://github.com/cloudpunks/awx-ee/issues/99)) ([f28f345](https://github.com/cloudpunks/awx-ee/commit/f28f345383fc3732fd72772ae0c5d69efd910178))
+* **patch:** update dependency python to v3.15.3 ([#95](https://github.com/cloudpunks/awx-ee/issues/95)) ([85d6199](https://github.com/cloudpunks/awx-ee/commit/85d6199bda76788db2cc4cdd1dd3547c797f3ad1))
+
 ## [2.1.1](https://github.com/cloudpunks/awx-ee/compare/v2.1.0...v2.1.1) (2026-12-07)
 
 ### Dependencies
